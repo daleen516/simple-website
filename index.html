@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Portal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for clean typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>Academia</h2>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Classes</a>
+                <a href="#">Assignments</a>
+                <a href="#">Grades</a>
+                <a href="#">Schedule</a>
+                <a href="#">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="btn-logout">Logout</button>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="main-content">
+            
+            <!-- HEADER -->
+            <header class="top-header">
+                <div class="welcome-msg">
+                    <h1>Welcome back, Alex!</h1>
+                    <p>Here's what's happening with your studies today.</p>
+                </div>
+                <div class="user-profile">
+                    <div class="user-info">
+                        <span class="user-name">Alex Mercer</span>
+                        <span class="user-role">Grade 11 Student</span>
+                    </div>
+                    <div class="avatar">AM</div>
+                </div>
+            </header>
+
+            <!-- STATS CARDS -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon attendance-icon">📅</div>
+                    <div class="stat-details">
+                        <h3>94%</h3>
+                        <p>Attendance</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon gpa-icon">📈</div>
+                    <div class="stat-details">
+                        <h3>3.82</h3>
+                        <p>Current GPA</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon assignments-icon">📝</div>
+                    <div class="stat-details">
+                        <h3>4</h3>
+                        <p>Pending Tasks</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TWO COLUMN LAYOUT -->
+            <div class="dashboard-body">
+                
+                <!-- RECENT ACTIVITY / SCHEDULE -->
+                <section class="schedule-section">
+                    <div class="section-header">
+                        <h2>Today's Schedule</h2>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Subject</th>
+                                    <th>Time</th>
+                                    <th>Room</th>
+                                    <th>Teacher</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Mathematics</strong></td>
+                                    <td>08:30 AM - 09:45 AM</td>
+                                    <td>Room 302</td>
+                                    <td>Mrs. Gable</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Advanced Chemistry</strong></td>
+                                    <td>10:00 AM - 11:15 AM</td>
+                                    <td>Lab B</td>
+                                    <td>Dr. Vance</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>English Literature</strong></td>
+                                    <td>12:00 PM - 01:15 PM</td>
+                                    <td>Room 105</td>
+                                    <td>Mr. Brooks</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- ANNOUNCEMENTS -->
+                <section class="announcements-section">
+                    <div class="section-header">
+                        <h2>Announcements</h2>
+                    </div>
+                    <div class="announcement-list">
+                        <div class="announcement-card">
+                            <span class="tag urgent">Urgent</span>
+                            <h4>Science Fair Registration</h4>
+                            <p>Final day to submit your team project proposals is this Friday.</p>
+                        </div>
+                        <div class="announcement-card">
+                            <span class="tag info">Event</span>
+                            <h4>Sports Day Tryouts</h4>
+                            <p>Track and field tryouts start next Monday at 3:30 PM on the main field.</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
